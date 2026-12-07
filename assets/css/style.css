@@ -217,6 +217,10 @@ button{ font:inherit; color:inherit; }
 .seal-logo{
   position:relative; z-index:2;
   width:62%; height:auto; display:block;
+  /* the mark's own bounding box is centred, but its weight is not: the N's
+     thin tail reaches right while the body sits left, so it reads off-centre
+     inside the ring. Nudge it back. Raise the number to shift further left. */
+  transform:translateX(-4%);
   /* the mark's own blue sits close to the door colour — lift it a little */
   filter:brightness(1.12) drop-shadow(0 1px 2px rgba(20,30,35,.45));
 }
