@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="116 215 384 412">
+  <defs>
+    <style>
+      .cls-1{fill:none;stroke:url(#linear-gradient-1);stroke-width:10;stroke-linecap:round}
+      .cls-2{fill:none;stroke:url(#linear-gradient-2);stroke-width:10;stroke-linecap:round}
+      .cls-3{fill:none;stroke:url(#linear-gradient-3);stroke-width:10;stroke-miterlimit:10}
+      .cls-4{fill:none;stroke:url(#linear-gradient-4);stroke-width:3;stroke-miterlimit:10}
+      .cls-5{fill:none;stroke:url(#linear-gradient-5);stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+      .cls-6{fill:none;stroke:url(#linear-gradient-6);stroke-width:10;stroke-linecap:round}
+      .cls-7{fill:none;stroke:url(#linear-gradient-7);stroke-width:10;stroke-linecap:round}
+      .cls-8{fill:none;stroke:url(#linear-gradient-8);stroke-width:10;stroke-miterlimit:10}
+      .cls-9{fill:none;stroke:url(#linear-gradient-9);stroke-width:10;stroke-miterlimit:10}
+      .cls-10{fill:none;stroke:url(#linear-gradient-10);stroke-width:10;stroke-miterlimit:10}
+      .cls-11{fill:none;stroke:url(#linear-gradient-11);stroke-width:10;stroke-miterlimit:10}
+      .cls-12{fill:none;stroke:url(#linear-gradient-12);stroke-width:10;stroke-miterlimit:10}
+    </style>
+    <linearGradient id="linear-gradient-1" x1="265.797" y1="222.764" x2="592.161" y2="426.212" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e8d28a"/>
+      <stop offset="0.5" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#a98a20"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="379.094" y1="265.25" x2="471.805" y2="277.819" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e8d28a"/>
+      <stop offset="0.5" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#a98a20"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="121.592" y1="594.989" x2="133.648" y2="600.439" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="284.931" y1="620.607" x2="288.548" y2="622.242" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="170.022" y1="392.925" x2="233.988" y2="421.841" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="170.747" y1="231.594" x2="429.448" y2="348.541" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="123.539" y1="576.206" x2="144.913" y2="615.718" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="164.718" y1="405.727" x2="176.775" y2="411.177" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="228.219" y1="429.118" x2="240.276" y2="434.568" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-10" x1="214.484" y1="417.878" x2="226.541" y2="423.328" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-11" x1="141.861" y1="405.101" x2="153.918" y2="410.551" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-12" x1="158.758" y1="405.39" x2="170.815" y2="410.84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b8c8cf"/>
+      <stop offset="1" stop-color="#6e838c"/>
+    </linearGradient>
+  </defs>
+  <title>FN-LOGO</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <g>
+        <path d="M265.797 586.26 L265.797 265.25 C265.797 236.926 284.68 222.764 308.283 222.764 C331.887 222.764 353.59 237.288 364.932 274.692 L426.302 487.124 C444.103 533.818 459.347 539.052 492.392 539.052" class="cls-1"/>
+        <path d="M426.302 265.25 L426.302 586.26 C426.302 609.863 402.698 619.305 379.094 609.863" class="cls-2"/>
+        <path d="M127.62 597.714" class="cls-3"/>
+      </g>
+      <path d="M286.739 621.425" class="cls-4"/>
+      <line x1="170.747" y1="407.383" x2="233.263" y2="407.383" class="cls-5"/>
+      <g>
+        <path d="M170.747 576.206 L170.747 288.242 C170.747 255.197 199.071 231.594 246.278 231.594 C284.044 231.594 307.648 243.396 326.53 259.918" class="cls-6"/>
+        <path d="M170.747 576.206 C170.747 599.81 142.422 609.252 123.539 595.089" class="cls-7"/>
+      </g>
+      <path d="M170.747 408.452" class="cls-8"/>
+      <path d="M234.248 431.843" class="cls-9"/>
+    </g>
+    <path d="M220.512 420.603" class="cls-10"/>
+    <path d="M147.89 407.826" class="cls-11"/>
+    <path d="M164.787 408.115" class="cls-12"/>
+  </g>
+</svg>

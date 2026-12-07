@@ -58,8 +58,6 @@ button{ font:inherit; color:inherit; }
 /* ---------- Shared decorative bits ---------- */
 .svg-defs{ position:absolute; width:0; height:0; overflow:hidden; }
 
-.mono-letter{ font-family:var(--f-script); color:var(--gold); line-height:1; }
-.mono-amp{ font-family:var(--f-serif); font-style:italic; color:var(--gold-soft); line-height:1; }
 
 /* =========================================================
    1 · DOOR LANDING
@@ -216,17 +214,11 @@ button{ font:inherit; color:inherit; }
   stroke:rgba(238,214,146,.45); stroke-width:.8; stroke-dasharray:2 6;
 }
 
-.seal-mono{
+.seal-logo{
   position:relative; z-index:2;
-  display:flex; align-items:baseline; justify-content:center; gap:.08em;
-}
-.seal-mono .mono-letter{
-  font-size:clamp(44px,12vw,68px); color:#F0DBA0;
-  text-shadow:0 0 14px rgba(240,219,160,.55), 0 1px 2px rgba(0,0,0,.35);
-}
-.seal-mono .mono-amp{
-  font-size:clamp(21px,5.6vw,31px); color:#E6CE85;
-  text-shadow:0 0 12px rgba(230,206,133,.5);
+  width:62%; height:auto; display:block;
+  /* the mark's own blue sits close to the door colour — lift it a little */
+  filter:brightness(1.12) drop-shadow(0 1px 2px rgba(20,30,35,.45));
 }
 
 .seal-shine{
@@ -883,9 +875,8 @@ input[aria-invalid="true"]{ border-color:#B5695E; }
   text-align:center;
   background:linear-gradient(180deg,var(--ivory) 0%,rgba(138,158,167,.16) 100%);
 }
-.footer-mono{ display:flex; align-items:baseline; justify-content:center; gap:.1em; }
-.footer-mono .mono-letter{ font-size:44px; }
-.footer-mono .mono-amp{ font-size:22px; }
+.footer-mono{ display:flex; justify-content:center; }
+.footer-logo{ width:clamp(96px,22vw,132px); height:auto; display:block; }
 .footer-th{ font-family:var(--f-thai); font-size:calc((18px) * var(--fs)); color:var(--ink); margin:14px 0 0; }
 .footer-en{
   font-family:var(--f-serif); font-style:italic; font-size:calc((15px) * var(--fs));
