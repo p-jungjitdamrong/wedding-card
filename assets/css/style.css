@@ -1,3 +1,11 @@
+/* The couple's names, in the same script as the logo on the door.
+   Self-hosted from the supplied TTF, subset to Latin and cut to woff2. */
+@font-face{
+  font-family:"Pinyon Script";
+  src:url("../fonts/pinyon-script.woff2") format("woff2");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+
 /* =========================================================
    Fah & Non — Wedding E-Card
    Minimal Luxury · Thai Modern
@@ -10,7 +18,7 @@
   --gold:#D4AF37;   --gold-soft:#E6CE85;   --gold-deep:#A98A20;
   --ink:#3B3A36;    --ink-soft:#6B6960;
 
-  --f-script:"Great Vibes", cursive;
+  --f-script:"Pinyon Script","Great Vibes",cursive;
   --f-serif:"Cormorant Garamond","Trirong",serif;
   /* figures only — Cormorant's 1 reads as a capital I */
   --f-num:"Playfair Display","Cormorant Garamond",serif;
