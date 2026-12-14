@@ -884,7 +884,7 @@ input[aria-invalid="true"]{ border-color:#B5695E; }
   background:linear-gradient(180deg,var(--ivory) 0%,rgba(138,158,167,.16) 100%);
 }
 .footer-mono{ display:flex; justify-content:center; }
-.footer-logo{ width:clamp(96px,22vw,132px); height:auto; display:block; }
+.footer-logo{ width:clamp(130px,30vw,180px); height:auto; display:block; }
 .footer-th{ font-family:var(--f-thai); font-size:calc((18px) * var(--fs)); color:var(--ink); margin:14px 0 0; }
 .footer-en{
   font-family:var(--f-serif); font-style:italic; font-size:calc((15px) * var(--fs));
