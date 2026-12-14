@@ -41,7 +41,8 @@ window.WEDDING = {
   monogram: {
     // ไฟล์โลโก้ลายเส้น F–N ใช้ทั้งบนประตูและท้ายการ์ด
     // เปลี่ยนโลโก้ = วางไฟล์ใหม่ทับ หรือแก้ชื่อไฟล์บรรทัดนี้
-    logo: 'assets/img/fn-logo.svg',
+    logo: 'assets/img/fn-logo.svg',        // ท้ายการ์ด — โลโก้เส้นเดิม
+    seal: 'assets/img/fn-logo-cats.svg',   // ตราบนประตู — ตัวอักษรทอง + แมวสองตัว
     alt:  'F & N',
     // ใช้เป็นตัวสำรองถ้าโหลดรูปไม่ขึ้น
     left: 'F', amp: '&', right: 'N'
